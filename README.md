@@ -22,8 +22,8 @@ Open source and free to use. I made these to help people, not to make money.
 | **[Access to Software Engineering](https://github.com/aweye786/access-to-software-engineering)** | A free roadmap into software engineering in the UK without A-levels, with official sources linked. | [Start at stage 0](https://github.com/aweye786/access-to-software-engineering/blob/main/roadmap/0-decide.md) |
 
 <p>
-  <img src="https://raw.githubusercontent.com/aweye786/classroom-points/main/docs/points-phone.png" alt="Classroom Points on a phone: pupil tiles with tally marks and behaviour buttons" width="260">
-  <img src="https://raw.githubusercontent.com/aweye786/phone-first-web-starter/main/docs/home-light.png" alt="The phone-first web starter's Home screen with a bottom tab bar" width="260">
+  <img src="https://raw.githubusercontent.com/aweye786/classroom-points/main/docs/points-phone.png" alt="Classroom Points on a phone: pupil tiles with tally marks and behaviour buttons" width="260" align="top">
+  <img src="https://raw.githubusercontent.com/aweye786/phone-first-web-starter/main/docs/home-light.png" alt="The phone-first web starter's Home screen with a bottom tab bar" width="260" align="top">
 </p>
 
 Every project has automated checks that run on each change.
