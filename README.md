@@ -10,15 +10,20 @@ It has accounts, small group plans, group chat, blocking and reporting, and an a
 
 ![Three Saaxiib screens: a small group plan, finding a time together, and a weekly circle](https://raw.githubusercontent.com/aweye786/portfolio/main/images/saaxiib.jpg)
 
-### Free tools for schools and learners
+### This month: record-lint
 
-Open source and free to use. I made these to help people, not to make money.
+I work on one project at a time. Right now it's **[record-lint](https://github.com/aweye786/record-lint)**, which checks school incident records. It flags judgement words and guessed motives, suggests the observed action to write instead, and never touches quoted speech. TypeScript with no dependencies and more than 500 automated tests.
+
+**[Try it in your browser](https://aweye786.github.io/record-lint/)**
+
+### Earlier free tools
+
+Open source and still free to use. The code is archived, so I'm not changing these at the moment.
 
 | Project | What it is | Try it |
 |---|---|---|
 | **[Classroom Points](https://github.com/aweye786/classroom-points)** | A classroom reward and behaviour tracker that runs entirely in the browser. No accounts, no server, and pupil data never leaves the device. TypeScript and Preact, with more than 100 automated tests. | [Open the app](https://aweye786.github.io/classroom-points/) |
 | **[Phone-first web starter](https://github.com/aweye786/phone-first-web-starter)** | A template for phone web apps: bottom tab navigation, offline support, light and dark themes, and install to the home screen. TypeScript with no framework. | [Open the demo](https://aweye786.github.io/phone-first-web-starter/) |
-| **[record-lint](https://github.com/aweye786/record-lint)** | A linter for school incident records. It flags judgement words and guessed motives, suggests the observed action to write instead, and never touches quoted speech. TypeScript with no dependencies and more than 500 automated tests. | [Try it in your browser](https://aweye786.github.io/record-lint/) |
 | **[Education Support Skills](https://github.com/aweye786/education-support-skills)** | Four skills that teach AI assistants to help teaching assistants: adapting worksheets, visual schedules, incident write-ups and de-escalation scripts. | [Read the examples](https://github.com/aweye786/education-support-skills/tree/main/examples) |
 | **[Access to Software Engineering](https://github.com/aweye786/access-to-software-engineering)** | A free roadmap into software engineering in the UK without A-levels, with official sources linked. | [Start at stage 0](https://github.com/aweye786/access-to-software-engineering/blob/main/roadmap/0-decide.md) |
 
@@ -26,8 +31,6 @@ Open source and free to use. I made these to help people, not to make money.
   <img src="https://raw.githubusercontent.com/aweye786/classroom-points/main/docs/points-phone.png" alt="Classroom Points on a phone: pupil tiles with tally marks and behaviour buttons" width="260" align="top">
   <img src="https://raw.githubusercontent.com/aweye786/phone-first-web-starter/main/docs/home-light.png" alt="The phone-first web starter's Home screen with a bottom tab bar" width="260" align="top">
 </p>
-
-Every project has automated checks that run on each change.
 
 ### Try these in your browser
 
